@@ -1,0 +1,272 @@
+@import 'tailwindcss';
+
+/* ------------------- */
+/* Root color variables */
+/* ------------------- */
+:root {
+  /* Base colors */
+  --background: #f9fafb;
+  --foreground: #191919;
+  --card-bg: #ffffff;
+  --primary: #0a66c2;
+  --primary-hover: #004182;
+  --accent: #057642;
+  --muted: #6c7680;
+  --border: #e0e0e0;
+  --input-bg: #ffffff;
+  --input-text: #191919;
+
+  /* Additional colors */
+  --success: #057642;
+  --warning: #b24020;
+  --error: #cc1016;
+  --tooltip-bg: rgba(0, 0, 0, 0.75);
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.05), 0 1px 3px rgba(0, 0, 0, 0.1);
+  --shadow-lg:
+    0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+
+  /* Tailwind custom theme extensions from tailwind.config.js */
+  --brand-blue: #1565d8;
+  --brand-gray: #8692a6;
+  --heading-dark: #191919;
+  --caption-gray: #494949;
+  --card-border: #d4d4d4;
+  --button-black: #000000;
+
+  /* Custom font family */
+  --font-sans: 'Noto Sans', ui-sans-serif, system-ui, sans-serif;
+}
+
+/* ------------------- */
+/* Base styles */
+/* ------------------- */
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans); /* Now uses custom font family */
+  line-height: 1.5;
+  min-height: 100vh;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: 600;
+  line-height: 1.25;
+  margin-bottom: 0.5em;
+  color: var(--foreground);
+}
+
+a {
+  color: var(--primary);
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+a:hover {
+  color: var(--primary-hover);
+}
+
+/* Form elements */
+input,
+select,
+textarea {
+  color: var(--input-text);
+}
+input::placeholder,
+select::placeholder,
+textarea::placeholder {
+  color: var(--muted);
+}
+
+input,
+select,
+textarea {
+  background-color: var(--input-bg);
+  border: 1px solid var(--border);
+  border-radius: 0.25rem;
+  font-size: 1rem;
+  padding: 0.5rem 0.75rem;
+  transition:
+    border-color 0.15s ease-in-out,
+    box-shadow 0.15s ease-in-out;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 2px rgba(10, 102, 194, 0.2);
+  outline: none;
+}
+
+/* Utility classes for dark mode compatibility (now just light theme, but kept for semantic class use) */
+.dark-mode-text {
+  color: var(--foreground);
+}
+
+.dark-mode-bg {
+  background-color: var(--background);
+}
+
+.dark-mode-card {
+  background-color: var(--card-bg);
+}
+
+.dark-mode-border {
+  border-color: var(--border);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: var(--muted);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: var(--primary);
+}
+
+/* Animations and transitions */
+.fade-in {
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.pulse {
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes spin-reverse {
+  from {
+    transform: rotate(360deg);
+  }
+  to {
+    transform: rotate(0deg);
+  }
+}
+
+.animate-spin-reverse {
+  animation: spin-reverse 1s linear infinite;
+}
+
+/* Status badges */
+.badge {
+  border-radius: 1rem;
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1;
+  padding: 0.25rem 0.5rem;
+}
+
+.badge-success {
+  background-color: rgba(5, 118, 66, 0.1);
+  color: var(--success);
+}
+
+.badge-warning {
+  background-color: rgba(178, 64, 32, 0.1);
+  color: var(--warning);
+}
+
+.badge-error {
+  background-color: rgba(204, 16, 22, 0.1);
+  color: var(--error);
+}
+
+/* =============================== */
+/* Custom Tailwind theme utilities */
+/* =============================== */
+
+/* Custom color utility classes */
+.text-brand-blue {
+  color: var(--brand-blue) !important;
+}
+.text-brand-gray {
+  color: var(--brand-gray) !important;
+}
+.text-heading-dark {
+  color: var(--heading-dark) !important;
+}
+.text-caption-gray {
+  color: var(--caption-gray) !important;
+}
+.text-button-black {
+  color: var(--button-black) !important;
+}
+
+.border-card-border {
+  border-color: var(--card-border) !important;
+}
+
+/* Custom font size utilities */
+.text-main-heading {
+  font-size: 36px !important;
+  line-height: 48px !important;
+}
+.text-section-text {
+  font-size: 16px !important;
+  line-height: 24px !important;
+}
+.text-nav-link {
+  font-size: 18px !important;
+  line-height: 28px !important;
+}
+.text-signup-link {
+  font-size: 14px !important;
+  line-height: 20px !important;
+}
+
+/* Toast animations */
+@keyframes slide-in {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.animate-slide-in {
+  animation: slide-in 0.3s ease-out;
+}

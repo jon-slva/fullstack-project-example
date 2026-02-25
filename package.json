@@ -1,0 +1,49 @@
+{
+  "name": "the-fourth-effect",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev --turbopack",
+    "dev:debug": "NODE_OPTIONS='--inspect' next dev",
+    "build": "next build --turbopack",
+    "start": "next start",
+    "lint": "next lint",
+    "process-third-party-data": "node ./scripts/index.js",
+    "working-script": "node ./scripts/working-script.js",
+    "csv-processor": "node ./scripts/csv-processor.js",
+    "csv-post-processor": "node ./scripts/csv-post-processor.js",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "dependencies": {
+    "axios": "^1.11.0",
+    "chart.js": "^4.4.9",
+    "cookie": "^1.0.2",
+    "csv-parser": "^3.2.0",
+    "date-fns": "^4.1.0",
+    "dotenv": "^17.2.1",
+    "js-cookie": "^3.0.5",
+    "next": "15.5.4",
+    "nookies": "^2.5.2",
+    "papaparse": "^5.5.3",
+    "react": "^19.0.0",
+    "react-datepicker": "^8.4.0",
+    "react-dom": "^19.0.0",
+    "react-hook-form": "^7.62.0",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3",
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "24.5.2",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@types/xlsx": "^0.0.35",
+    "eslint": "^9",
+    "eslint-config-next": "15.5.4",
+    "prettier": "^3",
+    "tailwindcss": "^4",
+    "typescript": "5.7.3"
+  }
+}

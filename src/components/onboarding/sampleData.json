@@ -1,0 +1,57 @@
+[
+  {
+    "detail": [
+      {
+        "type": "missing",
+        "loc": ["body", "query", "text"],
+        "msg": "Field required",
+        "input": {
+          "filters": {},
+          "extra": {
+            "founder_context": {
+              "company_name": "TechStartup Inc",
+              "stage": "seed",
+              "industry": "fintech",
+              "challenges": ["fundraising", "product-market fit"],
+              "goals": ["raise Series A"]
+            },
+            "task_type": "advisor_reasons"
+          }
+        }
+      }
+    ]
+  }
+]
+
+[
+  {
+    "posting": {
+      "id": "advisor_posting_1",
+      "title": "Seeking Sales & Revenue Generation Expert (CSO-level experience)",
+      "description": "We're a rapidly growing tech company aiming to revolutionize how small businesses manage their online presence. With an innovative suite of tools, we've seen initial traction, yet our revenue growth hasn't kept pace with user acquisition. We need a proven Sales & Revenue Generation Expert to help us refine our sales strategy, optimize our pricing models, and build a high-performing sales team.\n\nOur ideal advisor brings a track record of scaling revenue in a SaaS environment, understands the nuances of selling to SMBs, and can implement scalable processes. Your experience in building and leading sales organizations will be invaluable as we look to accelerate our growth trajectory. If you're passionate about empowering small businesses and are ready to roll up your sleeves, let's connect!",
+      "metadata": {
+        "advisor_category": "Sales & Revenue Generation Expert (CSO-level experience)",
+        "post": "We're a rapidly growing tech company aiming to revolutionize how small businesses manage their online presence. With an innovative suite of tools, we've seen initial traction, yet our revenue growth hasn't kept pace with user acquisition. We need a proven Sales & Revenue Generation Expert to help us refine our sales strategy, optimize our pricing models, and build a high-performing sales team.\n\nOur ideal advisor brings a track record of scaling revenue in a SaaS environment, understands the nuances of selling to SMBs, and can implement scalable processes. Your experience in building and leading sales organizations will be invaluable as we look to accelerate our growth trajectory. If you're passionate about empowering small businesses and are ready to roll up your sleeves, let's connect!",
+        "category": "advisor_posting",
+        "score": 1.0
+      },
+      "explanation": {
+        "reason": "Generated advisor posting for gmail.com",
+        "score": 1.0,
+        "factors": { "base_score": 1.0 }
+      }
+    },
+    "metadata": {
+      "recommender": "gemini_advisor_v1",
+      "version": "1.0.0",
+      "task_type": "advisor_posting",
+      "advisor_category": "Sales & Revenue Generation Expert (CSO-level experience)",
+      "user_context": {
+        "company_name": "gmail.com",
+        "stage": "Unknown Stage",
+        "industry": "not present"
+      },
+      "tenant_name": "tfe"
+    }
+  }
+]
